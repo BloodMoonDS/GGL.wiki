@@ -6,3 +6,6 @@ there are a few steps more before using the game library
 
 # Select User Library
 ![image](https://github.com/BloodMoonDS/GGL/assets/71611133/4dabc400-6d1f-41d4-806e-bc5f82605056)
+
+# click on user libraries
+![image](https://github.com/BloodMoonDS/GGL/assets/71611133/106c8b5d-83c7-48af-a534-b96681dac2da)
