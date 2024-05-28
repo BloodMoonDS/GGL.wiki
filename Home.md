@@ -16,3 +16,9 @@ there are a few steps more before using the game library
 # Name it GGL
 ![image](https://github.com/BloodMoonDS/GGL/assets/71611133/8df75cb1-9b03-4531-9262-83fbe0b093df)
 
+# Add an external JAR and look for GGL
+![image](https://github.com/BloodMoonDS/GGL/assets/71611133/2904477a-5e63-4edc-a5c5-1e454d4297bf)
+
+# Apply and close
+![image](https://github.com/BloodMoonDS/GGL/assets/71611133/07e34874-3a72-4551-b553-5566be903f79)
+
