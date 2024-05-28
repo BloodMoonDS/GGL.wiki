@@ -25,4 +25,7 @@ there are a few steps more before using the game library
 # Finish
 ![image](https://github.com/BloodMoonDS/GGL/assets/71611133/181e6812-3514-43e9-9912-e16779791600)
 
+# Create Package
+
+![image](https://github.com/BloodMoonDS/GGL/assets/71611133/724ac232-0829-4c17-9b78-7ed09db4af01)
 
