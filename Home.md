@@ -12,3 +12,7 @@ there are a few steps more before using the game library
 
 # Select New
 ![image](https://github.com/BloodMoonDS/GGL/assets/71611133/6e657a08-8964-4d25-9f95-1b9004886886)
+
+# Name it GGL
+![image](https://github.com/BloodMoonDS/GGL/assets/71611133/8df75cb1-9b03-4531-9262-83fbe0b093df)
+
