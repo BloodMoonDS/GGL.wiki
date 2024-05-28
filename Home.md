@@ -30,3 +30,7 @@ there are a few steps more before using the game library
 
 # Create a Class for that package
 ![image](https://github.com/BloodMoonDS/GGL/assets/71611133/fbbb5bbb-7931-490b-8783-5e8dca5208f0)
+
+# if necessary change order and export to this
+![image](https://github.com/BloodMoonDS/GGL/assets/71611133/5f72b416-e232-4b53-831c-d4b5fc20b264)
+
