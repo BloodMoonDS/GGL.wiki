@@ -22,3 +22,7 @@ there are a few steps more before using the game library
 # Apply and close
 ![image](https://github.com/BloodMoonDS/GGL/assets/71611133/07e34874-3a72-4551-b553-5566be903f79)
 
+# Finish
+![image](https://github.com/BloodMoonDS/GGL/assets/71611133/181e6812-3514-43e9-9912-e16779791600)
+
+
